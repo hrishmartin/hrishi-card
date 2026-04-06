@@ -21,28 +21,22 @@
     <div class="carousel-wrapper">
       <div class="carousel-track" id="track">
         <div class="carousel-slide">
-          <div class="placeholder-art">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A6A55" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          </div>
-          <span>Your artwork here</span>
+          <img src="images/Avani/circlebirds.jpg" style="width:100%; height:100%; object-fit:cover;" />
         </div>
         <div class="carousel-slide">
-          <div class="placeholder-art">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A6A55" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          </div>
-          <span>Your artwork here</span>
+          <img src="images/Avani/Birds Trio.jpg" style="width:100%; height:100%; object-fit:cover;" />
         </div>
         <div class="carousel-slide">
-          <div class="placeholder-art">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A6A55" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          </div>
-          <span>Your artwork here</span>
+          <img src="images/Avani/balcony wallpaper.jpg" style="width:100%; height:100%; object-fit:cover;" />
         </div>
         <div class="carousel-slide">
-          <div class="placeholder-art">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A6A55" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          </div>
-          <span>Your artwork here</span>
+          <img src="images/Restaurants/03_Bunny.jpg" style="width:100%; height:100%; object-fit:cover;" />
+        </div>
+        <div class="carousel-slide">
+          <img src="images/Restaurants/01_Frog.jpg" style="width:100%; height:100%; object-fit:cover;" />
+        </div>
+        <div class="carousel-slide">
+          <img src="images/Restaurants/IMG_6244.jpeg" style="width:100%; height:100%; object-fit:cover;" />
         </div>
       </div>
       <button class="carousel-btn prev" id="prev">&#8249;</button>
@@ -51,6 +45,8 @@
 
     <div class="dots">
       <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
       <div class="dot"></div>
       <div class="dot"></div>
       <div class="dot"></div>
@@ -65,7 +61,7 @@
 
   <script>
     let current = 0;
-    const slides = 4;
+    const slides = 6;
     const track = document.getElementById('track');
     const dots = document.querySelectorAll('.dot');
     function goTo(n) {
