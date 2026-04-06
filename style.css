@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #F0EBE1; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem 1rem; }
+.card { max-width: 390px; width: 100%; padding: 1.5rem 1.5rem 1.25rem; font-family: -apple-system, sans-serif; background: #F5F0E8; border-radius: 16px; border: 0.5px solid #D3C9B4; }
+.header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.5rem; gap: 12px; }
+.logo-frame { flex-shrink: 0; background: none; border: none; padding: 0; }
+.header-text { text-align: right; }
+.header-text h1 { font-size: 22px; font-weight: 500; color: #3B2F1E; letter-spacing: -0.5px; }
+.header-text p { font-size: 12px; color: #7A6A55; margin-top: 3px; }
+.carousel-wrapper { position: relative; margin-bottom: 1rem; border-radius: 8px; overflow: hidden; background: #E8DFD0; aspect-ratio: 4/5; }
+.carousel-track { display: flex; height: 100%; transition: transform 0.4s ease; }
+.carousel-slide { min-width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #7A6A55; flex-direction: column; gap: 8px; }
+.placeholder-art { width: 64px; height: 64px; border-radius: 50%; background: #C9B99A; display: flex; align-items: center; justify-content: center; }
+.carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(245,240,232,0.85); border: 0.5px solid #C9B99A; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 16px; color: #3B2F1E; z-index: 2; }
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+.dots { display: flex; justify-content: center; gap: 6px; margin-top: 10px; margin-bottom: 1.5rem; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: #C9B99A; cursor: pointer; transition: background 0.2s; }
+.dot.active { background: #7A6A55; }
+.link-btn { display: block; width: 100%; padding: 14px 20px; border-radius: 8px; border: none; background: #EDE5D8; color: #3B2F1E; font-size: 15px; font-weight: 500; text-align: center; text-decoration: none; cursor: pointer; margin-bottom: 10px; transition: background 0.2s; font-family: -apple-system, sans-serif; }
+.link-btn:hover { background: #E0D5C4; }
+.link-btn.primary { background: #7A6A55; color: #F5F0E8; }
+.link-btn.primary:hover { background: #6B5C49; }
+.contact-link { display: block; text-align: center; margin-top: 20px; margin-bottom: 1.25rem; font-size: 14px; color: #7A6A55; text-decoration: none; }
+.contact-link:hover { color: #3B2F1E; }
+.footer { border-top: 0.5px solid #D3C9B4; padding-top: 12px; text-align: center; font-size: 11px; color: #A8957D; }
